@@ -3840,3 +3840,15 @@ day,callsign,slot_utc,station,waveform,frames,snr_db,offset_hz,ionosonde,psk_rep
 2026-11-28,G7TAJ,19:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-11-28,G7TAJ,20:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-11-28,G7TAJ,21:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-11-28,GM4CXF,09:00,M0LTE,W4,126,18,0.3,unknown,good,2,1.4,-6,0.58,0.46,264,probe
+2026-11-28,GM4CXF,09:30,GM8BPQ,W4,36,4,-3.3,unknown,unknown,1,,,0.41,0.63,,bursts
+2026-11-28,GM4CXF,10:00,M0LTE,W3,68,16,0,unknown,good,3,1.2,-4,0.75,1.04,231,probe
+2026-11-28,GM4CXF,10:30,GM8BPQ,W4,152,20,-3.4,unknown,unknown,2,0.5,-2,0.36,0.12,,probe
+2026-11-28,GM4CXF,11:00,M0LTE,W4,116,9,0.1,unknown,good,2,1.5,-1,0.78,0.36,275,probe
+2026-11-28,GM4CXF,13:00,M0LTE,W4,150,10,-0.4,unknown,good,3,1.4,-8,0.86,0.28,256,probe
+2026-11-28,GM4CXF,13:30,GM8BPQ,W4,136,26,-3.6,unknown,unknown,2,1.4,-19,0.16,0.12,216,probe
+2026-11-28,GM4CXF,14:00,M0LTE,W3,56,11,-0.3,unknown,good,3,1.1,-1,1,0.58,213,probe
+2026-11-28,GM4CXF,14:30,GM8BPQ,,0,,,unknown,good,,,,,,,
+2026-11-28,GM4CXF,15:00,M0LTE,W4,105,12,-0.5,unknown,good,1,,,0.84,0.45,,probe
+2026-11-28,GM4CXF,15:30,GM8BPQ,,0,,,unknown,good,,,,,,,
+2026-11-28,GM4CXF,16:00,M0LTE,W3,2,,,unknown,unknown,,,,,,,
