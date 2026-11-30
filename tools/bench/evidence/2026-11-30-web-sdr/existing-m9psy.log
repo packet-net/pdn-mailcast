@@ -1,0 +1,28 @@
+2026-11-30T12:58:01+00:00 mailcast-rx pdn-mailcast-receiver[89]: audio: web receiver m9psy.tunnel.ubersdr.org, USB dial 7.052 MHz, signal centre 7.0538 MHz (M9PSY, RX888 with end-fed long wire (GPSDO), Dalgety Bay, Scotland, UK, reference offset 0 Hz)
+2026-11-30T13:00:24+00:00 mailcast-rx pdn-mailcast-receiver[89]: tone: 1800.0 Hz, 0.0 Hz from 1800 Hz, SNR 1.0 dB in 3 kHz, 10 s
+2026-11-30T13:02:36+00:00 mailcast-rx pdn-mailcast-receiver[89]: channel: the 13:00 UTC slot, from the probe, measured in 0.1 s: 1 path: 1 hop. Doppler spread 0.8 Hz: a little unsteady (the slower speeds cope best).
+2026-11-30T13:12:13+00:00 mailcast-rx pdn-mailcast-receiver[89]: slot: M0LTE's 13:00 UTC slot ended: 0 frames; 0 bytes decoded from them; tone SNR 1 dB, 0.0 Hz off; bulletins 0 completed, 0 delivered; no directory
+2026-11-30T13:28:01+00:00 mailcast-rx pdn-mailcast-receiver[89]: audio: web receiver m9psy.tunnel.ubersdr.org, USB dial 7.052 MHz, signal centre 7.0538 MHz (M9PSY, RX888 with end-fed long wire (GPSDO), Dalgety Bay, Scotland, UK, reference offset 0 Hz)
+2026-11-30T13:30:13+00:00 mailcast-rx pdn-mailcast-receiver[89]: tone: 1797.2 Hz, -2.8 Hz from 1800 Hz, SNR 19.8 dB in 3 kHz, 10 s
+2026-11-30T13:32:24+00:00 mailcast-rx pdn-mailcast-receiver[89]: channel: the 13:30 UTC slot, from the probe, measured in 0.1 s: 1 path: 1 hop. Doppler spread 0.6 Hz: a little unsteady (the slower speeds cope best).
+2026-11-30T13:42:13+00:00 mailcast-rx pdn-mailcast-receiver[89]: slot: GM8BPQ's 13:30 UTC slot ended: 0 frames; 0 bytes decoded from them; tone SNR 20 dB, -2.8 Hz off; bulletins 0 completed, 0 delivered; no directory
+2026-11-30T13:58:01+00:00 mailcast-rx pdn-mailcast-receiver[89]: audio: web receiver m9psy.tunnel.ubersdr.org, USB dial 7.052 MHz, signal centre 7.0538 MHz (M9PSY, RX888 with end-fed long wire (GPSDO), Dalgety Bay, Scotland, UK, reference offset 0 Hz)
+2026-11-30T14:00:14+00:00 mailcast-rx pdn-mailcast-receiver[89]: tone: 1799.6 Hz, -0.4 Hz from 1800 Hz, SNR -1.1 dB in 3 kHz, 10 s
+2026-11-30T14:02:26+00:00 mailcast-rx pdn-mailcast-receiver[89]: channel: the 14:00 UTC slot, from the probe, measured in 0.3 s: 1 path: 1 hop.
+2026-11-30T14:12:13+00:00 mailcast-rx pdn-mailcast-receiver[89]: slot: M0LTE's 14:00 UTC slot ended: 0 frames; 0 bytes decoded from them; tone SNR -1 dB, -0.4 Hz off; bulletins 0 completed, 0 delivered; no directory
+2026-11-30T14:28:01+00:00 mailcast-rx pdn-mailcast-receiver[89]: audio: web receiver m9psy.tunnel.ubersdr.org, USB dial 7.052 MHz, signal centre 7.0538 MHz (M9PSY, RX888 with end-fed long wire (GPSDO), Dalgety Bay, Scotland, UK, reference offset 0 Hz)
+2026-11-30T14:31:22+00:00 mailcast-rx pdn-mailcast-receiver[89]: tone: 1797.1 Hz, -2.9 Hz from 1800 Hz, SNR 17.6 dB in 3 kHz, 10 s
+2026-11-30T14:31:55+00:00 mailcast-rx pdn-mailcast-receiver[89]: directory for 2026-11-30: 3 bulletins in rotation, sent on 1200 bps (WN4), signed by GM8BPQ
+2026-11-30T14:35:01+00:00 mailcast-rx pdn-mailcast-receiver[89]: channel: the 14:30 UTC slot, from the probe and 1 of 5 bursts, measured in 0.5 s: 1 path: 1 hop. Doppler spread 0.3 Hz: steady (suits any speed). From the bursts: 1 path: 1 hop. Doppler spread 0.3 Hz: steady (suits any speed).
+2026-11-30T14:42:13+00:00 mailcast-rx pdn-mailcast-receiver[89]: slot: GM8BPQ's 14:30 UTC slot ended: 26 frames on 1200 bps (WN4); 7.0 KB decoded from them; tone SNR 18 dB, -2.9 Hz off; bulletins 0 completed, 0 delivered; directory heard, signed
+2026-11-30T14:58:01+00:00 mailcast-rx pdn-mailcast-receiver[89]: audio: web receiver m9psy.tunnel.ubersdr.org, USB dial 7.052 MHz, signal centre 7.0538 MHz (M9PSY, RX888 with end-fed long wire (GPSDO), Dalgety Bay, Scotland, UK, reference offset 0 Hz)
+2026-11-30T15:00:20+00:00 mailcast-rx pdn-mailcast-receiver[89]: tone: 1799.9 Hz, -0.1 Hz from 1800 Hz, SNR 9.6 dB in 3 kHz, 10 s
+2026-11-30T15:01:47+00:00 mailcast-rx pdn-mailcast-receiver[89]: bulletin complete: 29761_LU9DCE from LU9DCE to NEWS@WW, "SPACE 29-NOV"
+2026-11-30T15:02:04+00:00 mailcast-rx pdn-mailcast-receiver[89]: directory for 2026-11-30: 32 bulletins in rotation, sent on 1200 bps (WN4), signed by M0LTE
+2026-11-30T15:02:09+00:00 mailcast-rx pdn-mailcast-receiver[89]: bulletin complete: 29755_LU9DCE from LU9DCE to NEWS@WW, "STORM PREDICTION CENTER 29-NOV"
+2026-11-30T15:02:49+00:00 mailcast-rx pdn-mailcast-receiver[89]: bulletin complete: 29778_LU9DCE from LU9DCE to NEWS@WW, "ONALLBANDS 29-NOV"
+2026-11-30T15:03:13+00:00 mailcast-rx pdn-mailcast-receiver[89]: bulletin complete: 25834_VE2PKT from VA2OM to SOLAR@WW, "Latest solar radio flux report"
+2026-11-30T15:04:03+00:00 mailcast-rx pdn-mailcast-receiver[89]: bulletin complete: 29790_LU9DCE from LU9DCE to NEWS@WW, "DX NEWS 29-NOV"
+2026-11-30T15:07:40+00:00 mailcast-rx pdn-mailcast-receiver[89]: bulletin complete: 25835_VE2PKT from VA2OM to SOLAR@WW, "Solar and Geomagnetic Activity"
+2026-11-30T15:10:09+00:00 mailcast-rx pdn-mailcast-receiver[89]: channel: the 15:00 UTC slot, from the probe and 8 of 16 bursts, measured in 1.1 s: 2 paths: 1 hop, and 2 hops 1.7 ms later, 3 dB weaker. Reflection about 300 km up. Doppler spread 0.4 Hz: steady (suits any speed). From the bursts: 2 paths: 1 hop, and 2 hops 1.6 ms later, 6 dB weaker. Reflection about 290 km up. Doppler spread 0.4 Hz: steady (suits any speed).
+2026-11-30T15:12:13+00:00 mailcast-rx pdn-mailcast-receiver[89]: slot: M0LTE's 15:00 UTC slot ended: 123 frames on 1200 bps (WN4); 32.7 KB decoded from them; tone SNR 10 dB, -0.1 Hz off; bulletins 6 completed, 0 delivered, 7 already had; directory heard, signed

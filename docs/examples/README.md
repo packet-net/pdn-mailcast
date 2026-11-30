@@ -4,6 +4,7 @@ Whole config files for set-ups people have asked about. Each file was run exactl
 
 | Example | For |
 |---|---|
+| [Receiver on a web SDR](receiver-web-sdr/) | Receiving GB7RDG with no radio at all, through a public UberSDR. Run against GB7RDG's real slots, not on the bench |
 | [QO-100 head end](qo100-head-end/) | Sending mailcast through QO-100 from an SSB radio and a transverter |
 | [QO-100 receiver with an LNB and RTL-SDR](qo100-receiver-lnb-rtl-sdr/) | Receiving a QO-100 station with your own dish, LNB and dongle |
 | [QO-100 receiver on a sound card](qo100-receiver-sound-card/) | Receiving a QO-100 station from a web SDR or any receiver tuned by hand |

@@ -1,0 +1,3 @@
+slot 2026-11-30 13:00Z: done, 13:00:00 to 13:07:49Z, 163 of 163 frames sent in 18 bursts on ms110d-wn4, 31 bulletins in rotation (4 leftover), tone sent, probe sent, PA max 60.4 C, reference external 10 MHz, locked, reference feed ok (LOCKED)
+slot 2026-11-30 14:00Z: done, 14:00:00 to 14:07:38Z, 72 of 72 frames sent in 17 bursts on ms110d-wn3-long, 30 bulletins in rotation (4 leftover), tone sent, probe sent, PA max 62.1 C, reference external 10 MHz, locked, reference feed ok (LOCKED)
+slot 2026-11-30 15:00Z: done, 15:00:00 to 15:07:50Z, 163 of 163 frames sent in 18 bursts on ms110d-wn4, 32 bulletins in rotation (2 leftover), tone sent, probe sent, PA max 62.0 C, reference external 10 MHz, locked, reference feed ok (LOCKED)
