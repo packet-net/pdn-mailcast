@@ -1,0 +1,53 @@
+2026-11-30T12:58:14+00:00 mailcast-rx systemd[1]: Started mailcast-ubersdr-example.service - [systemd-run] /root/ubersdr-example/pkg/usr/lib/pdn-mailcast/pdn-mailcast-receiver --config /root/ubersdr-example/run/receiver.json.
+2026-11-30T12:58:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: web: status page at http://127.0.0.1:8139/
+2026-11-30T12:58:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: discovery: not announcing this receiver on the network, because its page is only on this machine; a head end here finds it by itself
+2026-11-30T12:58:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: pdn-mailcast receiver 0.43.0: listening on ubersdr:m9psy.tunnel.ubersdr.org (USB dial 7.052 MHz), delivering to LinBPQ at 127.0.0.1:8011 as Q0CAST
+2026-11-30T12:58:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: stations: /usr/share/pdn-mailcast-receiver/stations.json lists M0LTE
+2026-11-30T12:58:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: slots: M0LTE's slots are every hour on the hour, in daylight: by month, UTC, each slot ending by the close (10 minutes): Jan 08:30-17:18, Feb 08:02-18:39, Mar 07:59-20:06, Apr 09:25-20:53, May 07:42-22:23, Jun 07:36-00:00, Jul 06:56-23:42, Aug 07:04-22:13, Sep 08:41-19:20, Oct 08:19-17:17, Nov 07:49-16:43, Dec 08:24-17:01 (from the stations file)
+2026-11-30T12:58:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: config: there is no "sources" in the config file, so frames are accepted from the stations it knows of; add "sources" to accept others
+2026-11-30T12:58:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: config: frames are also accepted from the stations this receiver knows of: M0LTE
+2026-11-30T12:58:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: config: read /root/ubersdr-example/run/receiver.json
+2026-11-30T12:58:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: config: rig retuning off (no "rig"), hooks off (no "hooks"), daily report off (no "feedback")
+2026-11-30T12:58:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: audio: on 2026-11-30 the web SDR listens to all 8 daylight slots, at 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00 and 16:00 UTC, from 2 minutes before each to 12 after
+2026-11-30T12:58:15+00:00 mailcast-rx pdn-mailcast-receiver[135833]: audio: web receiver m9psy.tunnel.ubersdr.org, USB dial 7.052 MHz, signal centre 7.0538 MHz (M9PSY, RX888 with end-fed long wire (GPSDO), Dalgety Bay, Scotland, UK, reference offset 0 Hz)
+2026-11-30T13:00:24+00:00 mailcast-rx pdn-mailcast-receiver[135833]: tone: 1800.0 Hz, 0.0 Hz from 1800 Hz, SNR -0.5 dB in 3 kHz, 10 s
+2026-11-30T13:02:36+00:00 mailcast-rx pdn-mailcast-receiver[135833]: channel: the 13:00 UTC slot, from the probe, measured in 0.4 s: 1 path: 1 hop. Doppler spread 0.8 Hz: a little unsteady (the slower speeds cope best).
+2026-11-30T13:12:00+00:00 mailcast-rx pdn-mailcast-receiver[135833]: audio: the clock is outside the slot's listening window now; closing the web SDR until its next slot
+2026-11-30T13:12:00+00:00 mailcast-rx pdn-mailcast-receiver[135833]: slot: the 13:00 UTC slot ended: 0 frames; 0 bytes decoded from them; tone SNR -1 dB, 0.0 Hz off; bulletins 0 completed, 0 delivered; no directory
+2026-11-30T13:12:00+00:00 mailcast-rx pdn-mailcast-receiver[135833]: audio: the web SDR m9psy.tunnel.ubersdr.org is closed until 13:58 UTC, ready for the 14:00 UTC slot
+2026-11-30T13:58:01+00:00 mailcast-rx pdn-mailcast-receiver[135833]: audio: web receiver m9psy.tunnel.ubersdr.org, USB dial 7.052 MHz, signal centre 7.0538 MHz (M9PSY, RX888 with end-fed long wire (GPSDO), Dalgety Bay, Scotland, UK, reference offset 0 Hz)
+2026-11-30T14:00:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: tone: 1799.6 Hz, -0.4 Hz from 1800 Hz, SNR -1.0 dB in 3 kHz, 10 s
+2026-11-30T14:02:26+00:00 mailcast-rx pdn-mailcast-receiver[135833]: channel: the 14:00 UTC slot, from the probe, measured in 0.4 s: 1 path: 1 hop.
+2026-11-30T14:12:00+00:00 mailcast-rx pdn-mailcast-receiver[135833]: audio: the clock is outside the slot's listening window now; closing the web SDR until its next slot
+2026-11-30T14:12:00+00:00 mailcast-rx pdn-mailcast-receiver[135833]: audio: the web SDR m9psy.tunnel.ubersdr.org is closed until 14:58 UTC, ready for the 15:00 UTC slot
+2026-11-30T14:12:00+00:00 mailcast-rx pdn-mailcast-receiver[135833]: slot: the 14:00 UTC slot ended: 0 frames; 0 bytes decoded from them; tone SNR -1 dB, -0.4 Hz off; bulletins 0 completed, 0 delivered; no directory
+2026-11-30T14:58:01+00:00 mailcast-rx pdn-mailcast-receiver[135833]: audio: web receiver m9psy.tunnel.ubersdr.org, USB dial 7.052 MHz, signal centre 7.0538 MHz (M9PSY, RX888 with end-fed long wire (GPSDO), Dalgety Bay, Scotland, UK, reference offset 0 Hz)
+2026-11-30T15:00:20+00:00 mailcast-rx pdn-mailcast-receiver[135833]: tone: 1799.9 Hz, -0.1 Hz from 1800 Hz, SNR 9.6 dB in 3 kHz, 10 s
+2026-11-30T15:00:41+00:00 mailcast-rx pdn-mailcast-receiver[135833]: slot: 1 frame heard on 1200 bps (WN4)
+2026-11-30T15:00:43+00:00 mailcast-rx pdn-mailcast-receiver[135833]: store: envelope c93c2f364b2bf5c2 is complete, but no good directory lists it yet: held
+2026-11-30T15:01:09+00:00 mailcast-rx pdn-mailcast-receiver[135833]: store: envelope f5d124b23bfc1712 is complete, but no good directory lists it yet: held
+2026-11-30T15:01:29+00:00 mailcast-rx pdn-mailcast-receiver[135833]: store: envelope c16c0ead24eed220 is complete, but no good directory lists it yet: held
+2026-11-30T15:01:31+00:00 mailcast-rx pdn-mailcast-receiver[135833]: Ionosphere: Dourbes foF2 7.43 MHz at 14:40 UTC (21 min old). 40 m: open from 0 km out to 1000 km.
+2026-11-30T15:02:02+00:00 mailcast-rx pdn-mailcast-receiver[135833]: store: envelope 81356624240517fb is complete, but no good directory lists it yet: held
+2026-11-30T15:02:04+00:00 mailcast-rx pdn-mailcast-receiver[135833]: store: envelope c93c2f364b2bf5c2, held back, is now listed by a good directory: kept
+2026-11-30T15:02:04+00:00 mailcast-rx pdn-mailcast-receiver[135833]: store: envelope f5d124b23bfc1712, held back, is now listed by a good directory: kept
+2026-11-30T15:02:04+00:00 mailcast-rx pdn-mailcast-receiver[135833]: store: envelope c16c0ead24eed220, held back, is now listed by a good directory: kept
+2026-11-30T15:02:04+00:00 mailcast-rx pdn-mailcast-receiver[135833]: store: envelope 81356624240517fb, held back, is now listed by a good directory: kept
+2026-11-30T15:02:04+00:00 mailcast-rx pdn-mailcast-receiver[135833]: directory for 2026-11-30: 32 bulletins in rotation, sent on 1200 bps (WN4), signed by M0LTE
+2026-11-30T15:02:04+00:00 mailcast-rx pdn-mailcast-receiver[135833]: config: frames are also accepted from the stations this receiver knows of: GM8BPQ, M0LTE
+2026-11-30T15:02:04+00:00 mailcast-rx pdn-mailcast-receiver[135833]: slots: now following M0LTE every hour on the hour, in daylight: by month, UTC, each slot ending by the close (10 minutes): Jan 08:30-17:18, Feb 08:02-18:39, Mar 07:59-20:06, Apr 09:25-20:53, May 07:42-22:23, Jun 07:36-00:00, Jul 06:56-23:42, Aug 07:04-22:13, Sep 08:41-19:20, Oct 08:19-17:17, Nov 07:49-16:43, Dec 08:24-17:01; and evening slots from sunset until 22:00 UTC; GM8BPQ every hour at 30 minutes past, in daylight: from sunrise to sunset at IO68vl
+2026-11-30T15:02:04+00:00 mailcast-rx pdn-mailcast-receiver[135833]: slots: M0LTE's directory gives its slots as every hour on the hour, in daylight: by month, UTC, each slot ending by the close (10 minutes): Jan 08:30-17:18, Feb 08:02-18:39, Mar 07:59-20:06, Apr 09:25-20:53, May 07:42-22:23, Jun 07:36-00:00, Jul 06:56-23:42, Aug 07:04-22:13, Sep 08:41-19:20, Oct 08:19-17:17, Nov 07:49-16:43, Dec 08:24-17:01; and evening slots from sunset until 22:00 UTC; using that instead of the stations file's
+2026-11-30T15:04:03+00:00 mailcast-rx pdn-mailcast-receiver[135833]: store: bulletin 29790_LU9DCE (3597e5a52cade33d) is complete, waiting for its station's details
+2026-11-30T15:04:03+00:00 mailcast-rx pdn-mailcast-receiver[135833]: bulletin complete: 29790_LU9DCE from LU9DCE to NEWS@WW, "DX NEWS 29-NOV"
+2026-11-30T15:05:14+00:00 mailcast-rx pdn-mailcast-receiver[135833]: 40 m FT8/FT4/WSPR spots (PSK Reporter, last 30 min to 15:00 UTC, 5 min ago): open at 100 km (1271 spots, 171 stations, median -6 dB), 500 km (1514 spots, 187 stations, median -6 dB) and 1000 km (63 spots, 60 stations, median -3 dB).
+2026-11-30T15:05:31+00:00 mailcast-rx pdn-mailcast-receiver[135833]: slot: 100 frames heard
+2026-11-30T15:10:09+00:00 mailcast-rx pdn-mailcast-receiver[135833]: channel: the 15:00 UTC slot, from the probe and 8 of 16 bursts, measured in 1.1 s: 2 paths: 1 hop, and 2 hops 1.7 ms later, 3 dB weaker. Reflection about 300 km up. Doppler spread 0.4 Hz: steady (suits any speed). From the bursts: 2 paths: 1 hop, and 2 hops 1.6 ms later, 6 dB weaker. Reflection about 290 km up. Doppler spread 0.4 Hz: steady (suits any speed).
+2026-11-30T15:12:00+00:00 mailcast-rx pdn-mailcast-receiver[135833]: audio: the clock is outside the slot's listening window now; closing the web SDR until its next slot
+2026-11-30T15:12:00+00:00 mailcast-rx pdn-mailcast-receiver[135833]: audio: on 2026-11-30 the web SDR listens to all 20 slots of the 2 stations it follows, at 09:00, 09:30, 10:00, 10:30, 11:00, 11:30, 12:00, 12:30, 13:00, 13:30, 14:00, 14:30, 15:00, 15:30, 16:00, 17:00, 18:00, 19:00, 20:00 and 21:00 UTC, from 2 minutes before each to 12 after
+2026-11-30T15:12:00+00:00 mailcast-rx pdn-mailcast-receiver[135833]: audio: the web SDR m9psy.tunnel.ubersdr.org is closed until 15:28 UTC, ready for the 15:30 UTC slot
+2026-11-30T15:12:00+00:00 mailcast-rx pdn-mailcast-receiver[135833]: slot: the 15:00 UTC slot ended: 123 frames on 1200 bps (WN4); 32.7 KB decoded from them; tone SNR 10 dB, -0.1 Hz off; bulletins 1 completed, 0 delivered; directory heard, signed
+2026-11-30T15:12:58+00:00 mailcast-rx systemd[1]: Stopping mailcast-ubersdr-example.service - [systemd-run] /root/ubersdr-example/pkg/usr/lib/pdn-mailcast/pdn-mailcast-receiver --config /root/ubersdr-example/run/receiver.json...
+2026-11-30T15:12:58+00:00 mailcast-rx pdn-mailcast-receiver[135833]: stopped
+2026-11-30T15:12:58+00:00 mailcast-rx systemd[1]: mailcast-ubersdr-example.service: Deactivated successfully.
+2026-11-30T15:12:58+00:00 mailcast-rx systemd[1]: Stopped mailcast-ubersdr-example.service - [systemd-run] /root/ubersdr-example/pkg/usr/lib/pdn-mailcast/pdn-mailcast-receiver --config /root/ubersdr-example/run/receiver.json.
+2026-11-30T15:12:58+00:00 mailcast-rx systemd[1]: mailcast-ubersdr-example.service: Consumed 3min 40.197s CPU time, 241.7M memory peak.
