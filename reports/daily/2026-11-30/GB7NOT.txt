@@ -1,0 +1,35 @@
+Title: MCR GB7NOT 2026-11-30
+From: GB7NOT
+To: MCAST@GB7RDG.#42.GBR.EURO
+Type: B (bulletin)
+Bid: 6334BMGB7NOT
+Source: GB7RDG's LinBPQ mail store, message 5406 (m_005406.mes), copied 2026-12-01
+Check: stored size matches the BBS's index
+
+R:261201/0854Z 16632@GB7BEX.#38.GBR.EURO LinBPQ6.0.25
+R:261201/0852Z 11527@GB7BWR.#45.GBR.EURO LinBPQ6.0.25
+R:261130/2130Z 3021@GB7NOT.#23.GBR.EU LinBPQ6.0.26
+
+MCR1 0.43.0 IO92kx sc 17/17 40:RIG40 0 0
+09 W4 119 7 +0.5 IU+PG 2 1.5/-16 0.25 0.42 233 p M0LTE
+0930 - 0 - - IU+PG - - - - - - GM8BPQ
+10 W3 11 8 +0.5 IU+PU 2 1.5/-21 0.15 0.16 231 p M0LTE
+1030 - 0 - - IU+PU - - - - - - GM8BPQ
+11 W4 97 16 +0.8 IU+PG 1 - 0.12 0.16 - p M0LTE
+1130 - 0 - - IU+PG - - - - - - GM8BPQ
+12 W3 9 2 +0.3 IM+PU 2 - 0.39 0.47 - p M0LTE
+1230 - 0 - - IU+PU - - - - - - GM8BPQ
+13 W4 78 5 +0.0 IM+PU 2 1.9/-17 0.29 0.23 288 p M0LTE
+1330 - 0 - - IU+PU - - - - - - GM8BPQ
+14 W3 23 5 -0.8 IU+PG 2 1.8/-1 0.91 0.78 278 p M0LTE
+1430 - 0 2 -3.2 IU+PG 1 - 0.32 0.35 - p GM8BPQ
+15 W4 70 0 +0.0 IM+PG 1 - 0.35 0.32 - b M0LTE
+1530 W4 13 8 -3.0 IM+PG 1 - 0.35 0.18 - p GM8BPQ
+16 - 0 - - IU+PU - - - - - - M0LTE
+17 - 0 - - IU+PU - - - - - - M0LTE
+18 - 0 - - IU+PU - - - - - - M0LTE
+19 - 0 - - IU+PU - - - - - - M0LTE
+20 - 0 - - IU+PU - - - - - - M0LTE
+21 - 0 - - IU+PU - - - - - - M0LTE
+S GM8BPQ 7 2 13 0 5 - 0
+S M0LTE 13 7 407 17 5 256 0
