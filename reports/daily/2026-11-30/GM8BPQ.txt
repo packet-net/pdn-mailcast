@@ -1,0 +1,21 @@
+Title: MCR GM8BPQ 2026-11-30
+From: GM8BPQ
+To: MCAST@GB7RDG.#42.GBR.EURO
+Type: B (bulletin)
+Bid: 63347FGM8BPQ
+Source: GB7RDG's LinBPQ mail store, message 5410 (m_005410.mes), copied 2026-12-01
+Check: stored size matches the BBS's index
+
+R:261130/2130Z 2199@GB7BPQ.#76.GBR.EU LinBPQ6.0.26
+
+MCR1 0.43.0 IO68vl sc 0/0 18:RIG18 1 0
+09 - 0 -5 +3.2 IU+PU 2 - 0.44 0.57 - p
+14 - 0 -14 +3.2 IU+PU 1 - 1.06 0.97 - p
+15 W4 1 - - IU+PU 2 - 1.12 0.59 - b
+16 W3 12 5 +1.6 IM+PU 1 - 0.31 0.65 - p
+17 W3 18 6 +2.9 IM+PU 1 - 0.33 0.38 - p
+18 W3 2 - - IU+PU
+19 - 0 - - IU+PU
+20 - 0 - - IU+PU
+21 - 0 -5 +3.1 IU+PU 1 - 0.32 - - p
+S M0LTE 9 7 33 0 -5 - 0
