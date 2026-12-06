@@ -4562,6 +4562,9 @@ day,callsign,slot_utc,station,waveform,frames,snr_db,offset_hz,ionosonde,psk_rep
 2026-12-05,EI7KX,19:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-12-05,EI7KX,20:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-12-05,EI7KX,21:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-05,GM8BPQ,09:00,,W3,9,2,3.5,marginal,unknown,1,,,0.57,0.54,,probe
+2026-12-05,GM8BPQ,10:00,,W4,6,6,3.7,unknown,unknown,1,,,0.43,0.48,,probe
+2026-12-05,GM8BPQ,21:00,,,0,,,unknown,unknown,,,,,,,
 2026-12-05,M7TAW,09:00,,W3,55,20,2.4,marginal,good,1,,,0.27,0.28,,probe
 2026-12-05,M7TAW,10:00,,W4,124,16,2.5,marginal,good,2,,,0.22,0.28,,probe
 2026-12-05,M7TAW,11:00,,W3,61,13,2.4,good,good,2,1.9,-20,0.26,0.49,284,probe
