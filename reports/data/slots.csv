@@ -4937,6 +4937,14 @@ day,callsign,slot_utc,station,waveform,frames,snr_db,offset_hz,ionosonde,psk_rep
 2026-12-08,EI7KX,19:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-12-08,EI7KX,20:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-12-08,EI7KX,21:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-08,GM8BPQ,09:00,M0LTE,,0,1,3.3,unknown,unknown,1,,,0.36,0.55,,probe
+2026-12-08,GM8BPQ,15:30,GM8BPQ,,0,,,unknown,unknown,,,,,,,
+2026-12-08,GM8BPQ,16:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-08,GM8BPQ,17:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-08,GM8BPQ,18:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-08,GM8BPQ,19:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-08,GM8BPQ,20:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-08,GM8BPQ,21:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-12-08,M7TAW,09:00,,W4,101,9,2.9,marginal,unknown,2,1.8,-18,0.33,0.41,263,probe
 2026-12-08,M7TAW,10:00,,W3,57,17,2.8,marginal,good,1,,,0.29,0.33,,probe
 2026-12-08,M7TAW,11:00,,W4,115,10,2.3,good,good,1,,,0.26,0.32,,probe
