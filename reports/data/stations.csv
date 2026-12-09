@@ -443,3 +443,5 @@ day,callsign,station,listened,heard,frames,completed,snr_db,virtual_height_km,ot
 2026-12-07,GM8BPQ,M0LTE,13,9,78,2,0,253,0
 2026-12-07,M9TWM,GM8BPQ,7,6,37,2,-2,252,0
 2026-12-07,M9TWM,M0LTE,13,8,218,5,3,265,0
+2026-12-08,EI7KX,GM8BPQ,7,1,0,0,-2,,0
+2026-12-08,EI7KX,M0LTE,13,7,365,10,7,275,0
