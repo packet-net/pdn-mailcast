@@ -1,0 +1,25 @@
+Title: MCR M7TAW 2026-12-10
+From: M7TAW
+To: MCAST@GB7RDG.#42.GBR.EURO
+Type: B (bulletin)
+Bid: 6344YBM7TAW
+Source: GB7RDG's LinBPQ mail store, message 5609 (m_005609.mes), copied 2026-12-11
+Check: stored size matches the BBS's index
+
+R:261210/2130Z 602@GB7PTR.#48.GBR.EURO LinBPQ6.0.25
+
+MCR1 0.43.0 IO91ma sc 12/1 0 11 6
+09 W4 125 16 +3.0 IM+PG 2 1.8/-14 0.44 0.68 272 p
+10 W3 68 12 +1.9 IM+PG 1 - 0.27 0.46 - p
+11 W4 63 12 +1.8 IM+PG 1 - 0.27 0.7 - p
+12 W3 65 3 +3.0 IM+PG 1 - 0.3 0.31 - p
+13 W4 84 17 +3.1 IM+PG 1 - 0.25 0.77 - p
+14 W3 57 9 +2.9 IM+PG 1 - 0.31 0.5 - p
+15 W4 77 10 +2.3 IM+PG 1 - 0.29 0.42 - p
+16 - 0 - - IU+PU
+17 - 0 - - IU+PU
+18 - 0 - - IU+PU
+19 - 0 - - IU+PU
+20 - 0 - - IU+PU
+21 - 0 - - IU+PU
+S M0LTE 13 7 539 12 12 272 0
