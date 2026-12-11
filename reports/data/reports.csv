@@ -353,3 +353,6 @@ day,callsign,receiver_version,locator,audio,rebuilt,delivered,already_had,given_
 2026-12-08,GM8BPQ,0.43.0,IO68vl,sc,0,0,0,1,0,2,RIG15,8,1,0,bbs-store,size-verified,daily/2026-12-08/GM8BPQ.txt
 2026-12-08,M7TAW,0.43.0,IO91ma,sc,9,6,3,0,,,,13,7,384,bbs-store,size-verified,daily/2026-12-08/M7TAW.txt
 2026-12-09,GM8BPQ,0.43.0,IO68vl,sc,0,0,0,0,,,AUD590 RIG14,12,2,8,bbs-store,size-verified,daily/2026-12-09/GM8BPQ.txt
+2026-12-09,M7TAW,0.43.0,IO91ma,sc,13,7,6,0,,,,13,7,386,bbs-store,size-verified,daily/2026-12-09/M7TAW.txt
+2026-12-10,GM8BPQ,0.43.0,IO68vl,sc,0,0,1,0,,,AUD985 RIG22,11,7,12,bbs-store,size-verified,daily/2026-12-10/GM8BPQ.txt
+2026-12-10,M7TAW,0.43.0,IO91ma,sc,12,1,11,6,,,,13,7,539,bbs-store,size-verified,daily/2026-12-10/M7TAW.txt
