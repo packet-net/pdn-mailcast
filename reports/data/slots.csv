@@ -5105,3 +5105,16 @@ day,callsign,slot_utc,station,waveform,frames,snr_db,offset_hz,ionosonde,psk_rep
 2026-12-12,EI7KX,19:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-12-12,EI7KX,20:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-12-12,EI7KX,21:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-12,M7TAW,09:00,,W4,24,3,3.2,unknown,good,2,1.6,-13,0.41,0.73,236,probe
+2026-12-12,M7TAW,10:00,,W3,63,9,3,marginal,good,1,,,0.21,0.4,,probe
+2026-12-12,M7TAW,11:00,,W4,79,21,2.9,marginal,good,2,,,0.34,0.35,,probe
+2026-12-12,M7TAW,12:00,,W3,62,10,3.2,marginal,good,1,,,0.26,0.49,,probe
+2026-12-12,M7TAW,13:00,,W4,55,4,2.1,marginal,good,1,,,0.52,0.3,,bursts
+2026-12-12,M7TAW,14:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-12,M7TAW,15:00,,W4,11,,,unknown,unknown,,,,,,,
+2026-12-12,M7TAW,16:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-12,M7TAW,17:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-12,M7TAW,18:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-12,M7TAW,19:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-12,M7TAW,20:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-12,M7TAW,21:00,,,0,,,unknown,unknown,,,,,,,
