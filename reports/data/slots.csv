@@ -5154,3 +5154,14 @@ day,callsign,slot_utc,station,waveform,frames,snr_db,offset_hz,ionosonde,psk_rep
 2026-12-13,EI7KX,19:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-12-13,EI7KX,20:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-12-13,EI7KX,21:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-13,GM8BPQ,09:00,M0LTE,W3,5,2,3.4,marginal,unknown,1,,,0.42,0.33,,probe
+2026-12-13,GM8BPQ,14:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-13,GM8BPQ,14:30,GM8BPQ,,0,,,unknown,unknown,,,,,,,
+2026-12-13,GM8BPQ,15:00,M0LTE,,0,-9,2.7,unknown,unknown,2,0.8,-1,0.44,0.78,214,probe
+2026-12-13,GM8BPQ,15:30,GM8BPQ,,0,,,unknown,unknown,,,,,,,
+2026-12-13,GM8BPQ,16:00,M0LTE,,0,-3,2.5,unknown,unknown,1,,,0.38,0.51,,probe
+2026-12-13,GM8BPQ,17:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-13,GM8BPQ,18:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-13,GM8BPQ,19:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-13,GM8BPQ,20:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-13,GM8BPQ,21:00,M0LTE,,0,,,unknown,unknown,,,,,,,
