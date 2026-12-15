@@ -369,3 +369,4 @@ day,callsign,receiver_version,locator,audio,rebuilt,delivered,already_had,given_
 2026-12-13,GB7NOT,0.43.0,IO92kx,sc,9,9,0,0,,,HOOK1 RIG41,20,7,197,bbs-store,size-verified,daily/2026-12-13/GB7NOT.txt
 2026-12-13,GM8BPQ,0.43.0,IO68vl,sc,0,0,0,0,,,RIG18,11,3,5,bbs-store,size-verified,daily/2026-12-13/GM8BPQ.txt
 2026-12-14,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,7,7,0,0,,,AUD6,20,13,184,bbs-store,size-verified,daily/2026-12-14/EI7KX.txt
+2026-12-14,GM8BPQ,0.43.0,IO68vl,sc,0,0,0,0,,,RIG26,14,9,19,bbs-store,size-verified,daily/2026-12-14/GM8BPQ.txt
