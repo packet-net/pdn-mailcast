@@ -5267,3 +5267,6 @@ day,callsign,slot_utc,station,waveform,frames,snr_db,offset_hz,ionosonde,psk_rep
 2026-12-15,GM8BPQ,19:00,,,0,-11,3.1,unknown,unknown,1,,,0.35,0.61,,probe
 2026-12-15,GM8BPQ,20:00,,,0,,,unknown,unknown,,,,,,,
 2026-12-15,GM8BPQ,21:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-16,GM8BPQ,09:00,,W4,19,,,unknown,unknown,1,,,0.75,0.26,,bursts
+2026-12-16,GM8BPQ,13:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-16,GM8BPQ,14:00,,,0,,,unknown,unknown,,,,,,,
