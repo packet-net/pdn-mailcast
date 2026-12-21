@@ -378,6 +378,10 @@ day,callsign,receiver_version,locator,audio,rebuilt,delivered,already_had,given_
 2026-12-16,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,4,3,0,1,,,,20,5,57,bbs-store,size-verified,daily/2026-12-16/EI7KX.txt
 2026-12-16,GM8BPQ,0.43.0,IO68vl,sc,1,0,0,0,,,RIG6,3,1,19,bbs-store,size-verified,daily/2026-12-16/GM8BPQ.txt
 2026-12-17,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,5,5,0,1,,,,20,6,60,bbs-store,size-verified,daily/2026-12-17/EI7KX.txt
+2026-12-17,GM8BPQ,0.43.0,IO68vl,sc,1,0,0,0,,,RIG2,1,1,6,bbs-store,size-verified,daily/2026-12-17/GM8BPQ.txt
 2026-12-18,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,2,2,0,0,,,AUD9,20,3,37,bbs-store,size-verified,daily/2026-12-18/EI7KX.txt
+2026-12-18,GM8BPQ,0.43.0,IO68vl,sc,0,0,1,0,,,RIG18,9,2,1,bbs-store,size-verified,daily/2026-12-18/GM8BPQ.txt
 2026-12-19,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,0,1,0,0,,,,20,5,19,bbs-store,size-verified,daily/2026-12-19/EI7KX.txt
+2026-12-19,GM8BPQ,0.43.0,IO68vl,sc,0,0,1,0,,,RIG22,11,3,1,bbs-store,size-verified,daily/2026-12-19/GM8BPQ.txt
 2026-12-20,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,2,0,0,0,,,,20,5,12,bbs-store,size-verified,daily/2026-12-20/EI7KX.txt
+2026-12-20,GM8BPQ,0.43.0,IO68vl,sc,0,0,0,0,,,RIG12,6,1,0,bbs-store,size-verified,daily/2026-12-20/GM8BPQ.txt
