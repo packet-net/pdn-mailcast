@@ -5527,3 +5527,12 @@ day,callsign,slot_utc,station,waveform,frames,snr_db,offset_hz,ionosonde,psk_rep
 2026-12-22,EI7KX,19:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-12-22,EI7KX,20:00,M0LTE,,0,,,unknown,unknown,,,,,,,
 2026-12-22,EI7KX,21:00,M0LTE,,0,,,unknown,unknown,,,,,,,
+2026-12-22,GM8BPQ,09:00,,,0,-2,3.1,unknown,unknown,1,,,0.45,0.51,,probe
+2026-12-22,GM8BPQ,10:00,,,0,-10,2.5,unknown,unknown,3,0.9,-3,0.35,0.57,222,probe
+2026-12-22,GM8BPQ,13:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-22,GM8BPQ,16:00,,W3,2,,,unknown,unknown,,,,,,,
+2026-12-22,GM8BPQ,17:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-22,GM8BPQ,18:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-22,GM8BPQ,19:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-22,GM8BPQ,20:00,,,0,,,unknown,unknown,,,,,,,
+2026-12-22,GM8BPQ,21:00,,,0,,,unknown,unknown,,,,,,,
