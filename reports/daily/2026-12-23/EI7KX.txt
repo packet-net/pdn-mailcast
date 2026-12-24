@@ -1,0 +1,33 @@
+Title: MCR EI7KX 2026-12-23
+From: EI7KX
+To: MCAST@GB7RDG.#42.GBR.EURO
+Type: B (bulletin)
+Bid: 63572AEI7KX
+Source: GB7RDG's LinBPQ mail store, message 5748 (m_005748.mes), copied 2026-12-24
+Check: stored size matches the BBS's index
+
+R:261223/2130Z 914@EI7KX.EI7KX.IRL.EURO LinBPQ6.0.26
+
+MCR1 0.43.0 IO83jj nope.tunnel.ubersdr.org 0/0 0 0 0
+09 - 0 - - IU+PU - - - - - - M0LTE
+0930 - 0 - - IU+PU - - - - - - GM8BPQ
+10 - 0 3 +1.3 IU+PU 1 - 0.05 0.84 - p M0LTE
+1030 - 0 - - IU+PU - - - - - - GM8BPQ
+11 - 0 - - IU+PU - - - - - - M0LTE
+1130 - 0 - - IU+PU - - - - - - GM8BPQ
+12 W4 7 -3 +0.6 IU+PU 1 - 0 0.08 - p M0LTE
+1230 - 0 - - IU+PU - - - - - - GM8BPQ
+13 - 0 - - IU+PU - - - - - - M0LTE
+1330 - 0 3 -1.5 IU+PU 1 - 0.35 0.31 - p GM8BPQ
+14 - 0 -8 +1.0 IU+PU 2 1.8/-12 0.41 0.32 284 p M0LTE
+1430 W4 4 8 -1.6 IU+PU 1 - 0.33 0.31 - p GM8BPQ
+15 - 0 - - IU+PU - - - - - - M0LTE
+1530 - 0 - - IU+PU - - - - - - GM8BPQ
+16 - 0 - - IU+PU - - - - - - M0LTE
+17 - 0 - - IU+PU - - - - - - M0LTE
+18 - 0 - - IU+PU - - - - - - M0LTE
+19 - 0 - - IU+PU - - - - - - M0LTE
+20 - 0 - - IU+PU - - - - - - M0LTE
+21 - 0 - - IU+PU - - - - - - M0LTE
+S GM8BPQ 7 2 4 0 6 - 0
+S M0LTE 13 3 7 0 -3 284 0
