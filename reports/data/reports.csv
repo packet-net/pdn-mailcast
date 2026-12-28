@@ -365,6 +365,8 @@ day,callsign,receiver_version,locator,audio,rebuilt,delivered,already_had,given_
 2026-12-09,GM8BPQ,0.43.0,IO68vl,sc,0,0,0,0,,,AUD590 RIG14,12,2,8,bbs-store,size-verified,daily/2026-12-09/GM8BPQ.txt
 2026-12-09,M7TAW,0.43.0,IO91ma,sc,13,7,6,0,,,,13,7,386,bbs-store,size-verified,daily/2026-12-09/M7TAW.txt
 2026-12-10,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,0,0,0,0,,,AUD560,20,0,0,bbs-store,size-verified,daily/2026-12-10/EI7KX.txt
+2026-12-10,G7TAJ,0.43.0,IO81ld,sdr,9,0,9,3,,,,20,15,887,bbs-store,size-verified,daily/2026-12-10/G7TAJ.txt
+2026-12-10,GB7NOT,0.43.0,IO92kx,sc,9,11,0,11,,,RIG40,20,16,513,bbs-store,size-verified,daily/2026-12-10/GB7NOT.txt
 2026-12-10,GM8BPQ,0.43.0,IO68vl,sc,0,0,1,0,,,AUD985 RIG22,11,7,12,bbs-store,size-verified,daily/2026-12-10/GM8BPQ.txt
 2026-12-10,M7TAW,0.43.0,IO91ma,sc,12,1,11,6,,,,13,7,539,bbs-store,size-verified,daily/2026-12-10/M7TAW.txt
 2026-12-11,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,14,14,0,8,0,5,,20,10,390,bbs-store,size-verified,daily/2026-12-11/EI7KX.txt
