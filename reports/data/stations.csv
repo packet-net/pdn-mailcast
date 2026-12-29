@@ -546,3 +546,5 @@ day,callsign,station,listened,heard,frames,completed,snr_db,virtual_height_km,ot
 2026-12-26,EI7KX,M0LTE,13,2,69,3,-3,,0
 2026-12-27,EI7KX,GM8BPQ,7,0,0,0,,,0
 2026-12-27,EI7KX,M0LTE,13,3,85,3,-3,,0
+2026-12-28,EI7KX,GM8BPQ,7,0,0,0,,,0
+2026-12-28,EI7KX,M0LTE,13,4,29,1,-3,250,0
