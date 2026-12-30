@@ -413,3 +413,4 @@ day,callsign,receiver_version,locator,audio,rebuilt,delivered,already_had,given_
 2026-12-26,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,3,2,0,0,0,1,,20,2,69,bbs-store,size-verified,daily/2026-12-26/EI7KX.txt
 2026-12-27,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,3,3,0,3,,,AUD81,20,3,85,bbs-store,size-verified,daily/2026-12-27/EI7KX.txt
 2026-12-28,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,1,0,0,1,,,,20,4,29,bbs-store,size-verified,daily/2026-12-28/EI7KX.txt
+2026-12-29,EI7KX,0.43.0,IO83jj,nope.tunnel.ubersdr.org,4,4,0,2,,,,20,6,110,bbs-store,size-verified,daily/2026-12-29/EI7KX.txt
